@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-obsidian: #080706;
+    --bg-walnut-deep: #120d0a;
+    --bg-walnut-card: #19120e;
+    --bg-walnut-elevated: #221812;
+    --accent-gold: #d4af37;
+    --accent-gold-soft: #e5c96d;
+    --accent-gold-muted: #9e7e24;
+    --text-warm-white: #f5efe6;
+    --text-sand: #c9bfb2;
+    --text-muted: #8f8477;
+    --border-hairline: rgba(212, 175, 55, 0.18);
+  }
+
+  html {
+    background-color: var(--bg-obsidian);
+    color: var(--text-warm-white);
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: var(--bg-obsidian);
+    color: var(--text-warm-white);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+
+  .font-mono-code {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Custom subtle wood-grain & architectural texture overlays */
+.wood-grain-surface {
+  background-image:
+    radial-gradient(ellipse at 20% 0%, rgba(212, 175, 55, 0.08) 0%, transparent 55%),
+    radial-gradient(ellipse at 85% 100%, rgba(92, 54, 28, 0.16) 0%, transparent 55%),
+    repeating-linear-gradient(
+      92deg,
+      rgba(255, 255, 255, 0.012) 0px,
+      rgba(255, 255, 255, 0.012) 1px,
+      transparent 1px,
+      transparent 14px
+    );
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #f3e0a3 0%, #d4af37 45%, #b38922 75%, #f5e6b8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.gold-border-glow {
+  border: 1px solid rgba(212, 175, 55, 0.25);
+  box-shadow: 0 20px 60px -20px rgba(0, 0, 0, 0.85), inset 0 1px 0 rgba(212, 175, 55, 0.15);
+}
+
+.gold-hairline {
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, rgba(212, 175, 55, 0.55) 50%, transparent 100%);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080706;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2c2018;
+  border-radius: 4px;
+  border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9e7e24;
+}
